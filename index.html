@@ -1038,12 +1038,6 @@
             // Force clear storage on fresh load (to test onboarding)
             // This is added specifically per user request to always see onboarding on new code.
             // In a real app, you would remove this block.
-            if (!sessionStorage.getItem('firstLoad')) {
-                localStorage.removeItem('cinema_user');
-                localStorage.removeItem('cinema_library');
-                localStorage.removeItem('cinema_history');
-                sessionStorage.setItem('firstLoad', 'true');
-            }
 
             userProfile = JSON.parse(localStorage.getItem('cinema_user'));
             mediaLibrary = JSON.parse(localStorage.getItem('cinema_library')) || [];
